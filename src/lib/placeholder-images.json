@@ -1,0 +1,100 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Spacious and modern living room interior",
+      "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "modern interior"
+    },
+    {
+      "id": "property1-ext",
+      "description": "Exterior view of a modern duplex",
+      "imageUrl": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob3VzZXxlbnwwfHx8fDE3Njg1MDA2MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern house"
+    },
+    {
+      "id": "property1-int",
+      "description": "Interior living room of a modern duplex",
+      "imageUrl": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc2ODQ4MjAyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "property2-ext",
+      "description": "Cozy apartment building exterior",
+      "imageUrl": "https://images.unsplash.com/photo-1619542402915-dcaf30e4e2a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YXBhcnRtZW50JTIwYnVpbGRpbmd8ZW58MHx8fHwxNzY4NDQ2MzkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment building"
+    },
+    {
+      "id": "property2-int",
+      "description": "Modern kitchen in a cozy apartment",
+      "imageUrl": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2ODUwMzk5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "property3-ext",
+      "description": "Sprawling land for development",
+      "imageUrl": "https://images.unsplash.com/photo-1634093540869-edcda51c8a68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbXB0eSUyMGxvdHxlbnwwfHx8fDE3Njg0NDYzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "empty lot"
+    },
+    {
+      "id": "property4-ext",
+      "description": "Luxury villa with a pool",
+      "imageUrl": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3Njg0MDUxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury villa"
+    },
+    {
+      "id": "property4-int",
+      "description": "Spacious bedroom with a balcony view",
+      "imageUrl": "https://images.unsplash.com/photo-1758448755969-8791367cf5c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGFjaW91cyUyMGJlZHJvb218ZW58MHx8fHwxNzY4NDYyNTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spacious bedroom"
+    },
+    {
+      "id": "property5-ext",
+      "description": "Exterior of a modern small apartment building",
+      "imageUrl": "https://images.unsplash.com/photo-1574362846839-4d7dea383756?q=80&w=600&auto=format&fit=crop",
+      "imageHint": "apartment exterior"
+    },
+    {
+      "id": "property5-int",
+      "description": "Interior of a cozy studio apartment",
+      "imageUrl": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=600&auto=format&fit=crop",
+      "imageHint": "studio apartment"
+    },
+    {
+      "id": "property7-ext",
+      "description": "Exterior of a beachfront villa",
+      "imageUrl": "https://images.unsplash.com/photo-1594398931146-ce2a73956973?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "beachfront villa"
+    },
+    {
+      "id": "property7-int",
+      "description": "Interior of a beachfront villa living room",
+      "imageUrl": "https://images.unsplash.com/photo-1615529182902-959c23533816?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "luxury interior"
+    },
+    {
+      "id": "agent1",
+      "description": "Professional portrait of a real estate agent",
+      "imageUrl": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3Njg1MDcyNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "testimonial1",
+      "description": "Happy client in front of their new home",
+      "imageUrl": "https://images.unsplash.com/photo-1535295972055-1c762f4483e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHBlcnNvbnxlbnwwfHx8fDE3Njg0NTcwMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy person"
+    },
+    {
+      "id": "testimonial2",
+      "description": "Smiling couple who just bought a property",
+      "imageUrl": "https://images.unsplash.com/photo-1687119157032-639b85c7bc70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWlsaW5nJTIwY291cGxlfGVufDB8fHx8MTc2ODUxMTU4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling couple"
+    },
+    {
+      "id": "testimonial3",
+      "description": "Satisfied investor",
+      "imageUrl": "https://images.unsplash.com/photo-1589386417686-0d34b5903d23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzY4NDExNzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    }
+  ]
+}
